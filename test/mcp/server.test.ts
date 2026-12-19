@@ -1,6 +1,7 @@
 import { reset } from "cloudflare:test";
 import { exports } from "cloudflare:workers";
 import { afterEach, describe, expect, it } from "vitest";
+import { version } from "../../package.json";
 import { call, connect } from "./client";
 
 afterEach(() => reset());
@@ -19,6 +20,12 @@ describe("acesso ao servidor", () => {
 
   it("só atende em /mcp", async () => {
     expect((await request({ host: "localhost" }, "/")).status).toBe(404);
+  });
+});
+
+describe("identificação do servidor", () => {
+  it("informa a versão do package.json", async () => {
+    expect((await connect()).getServerVersion()).toMatchObject({ name: "retoma", version });
   });
 });
 

@@ -11,7 +11,7 @@ e retome em outra, sabendo onde parou, o que já foi decidido e o que falta.
 Precisa do Node 24. Não precisa de conta na Cloudflare.
 
 ```sh
-git clone -b develop https://github.com/henriquessouzas/retoma-second-brain
+git clone https://github.com/henriquessouzas/retoma-second-brain
 cd retoma-second-brain
 npm ci
 npm run dev

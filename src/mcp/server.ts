@@ -1,5 +1,6 @@
 import { McpServer } from "@modelcontextprotocol/server";
 import { z } from "zod";
+import { version } from "../../package.json";
 import type { Brain } from "../storage/brain";
 import { registerReadTools } from "./read-tools";
 import { callSource } from "./source";
@@ -18,7 +19,7 @@ const READ = { readOnlyHint: true, openWorldHint: false };
 const CREATE = { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false };
 
 export function createServer(brain: DurableObjectStub<Brain>, request: Request | undefined): McpServer {
-  const server = new McpServer({ name: "retoma", version: "0.0.0" }, { instructions: INSTRUCTIONS });
+  const server = new McpServer({ name: "retoma", version }, { instructions: INSTRUCTIONS });
 
   server.registerTool(
     "list_projects",
