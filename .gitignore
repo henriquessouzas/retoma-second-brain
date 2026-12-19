@@ -12,3 +12,6 @@ coverage/
 !.dev.vars.example
 .claude/settings.local.json
 CLAUDE.local.md
+
+# Gerado por `npm run types` a partir do wrangler.jsonc
+worker-configuration.d.ts
