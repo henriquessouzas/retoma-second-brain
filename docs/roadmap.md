@@ -3,7 +3,7 @@
 Cada item é uma branch. A ordem pode mudar; o escopo de uma etapa é fechado
 antes de ela começar.
 
-## v0.1: núcleo local
+## v0.1: núcleo local (lançada em 2026-12-19)
 
 Roda na própria máquina, sem conta na Cloudflare.
 
